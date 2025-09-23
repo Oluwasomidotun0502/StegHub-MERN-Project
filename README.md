@@ -9,23 +9,23 @@ This repository documents every step of the project setup with **detailed explan
 
 StegHub-MERN-Project/
 
-│── client/ # React frontend
+── client/ # React frontend
 
-│── server/ # Node.js + Express backend
+── server/ # Node.js + Express backend
 
-│── images/ # Setup and deployment snapshots
+── images/ # Setup and deployment snapshots
 
-│── AWS-Setup.md # EC2 + AWS configuration guide
+── AWS-Setup.md # EC2 + AWS configuration guide
 
-│── Backend-Setup.md # Backend setup documentation
+── Backend-Setup.md # Backend setup documentation
 
-│── Frontend-Setup.md # Frontend setup documentation
+── Frontend-Setup.md # Frontend setup documentation
 
-│── Postman-Testing.md # API testing with Postman
+── Postman-Testing.md # API testing with Postman
 
-│── Deployment.md # Final deployment steps
+── Deployment.md # Final deployment steps
 
-│── README.md # Main documentation
+── README.md # Main documentation
 
 
 ---
